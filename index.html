@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phalak's Dawn - A Romantic Animated Story</title>
+    <style>
+        body {
+            font-family: 'Dancing Script', cursive; /* Romantic, handwritten font */
+            background: linear-gradient(to bottom, #ffebee, #fce4ec, #f8bbd9); /* Soft pinks */
+            color: #ad1457; /* Deep pink text */
+            margin: 0;
+            padding: 20px;
+            text-align: center;
+            overflow: hidden;
+            position: relative;
+        }
+        h1 {
+            font-size: 3em;
+            color: #e91e63; /* Bright pink */
+            margin-bottom: 20px;
+            animation: glow 2s ease-in-out infinite alternate;
+            text-shadow: 0 0 10px #ff80ab;
+        }
+        .story-container {
+            max-width: 800px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 2;
+        }
+        .slide {
+            display: none;
+            font-size: 1.4em;
+            line-height: 1.8;
+            padding: 30px;
+            background: rgba(255, 255, 255, 0.9);
+            border-radius: 20px;
+            box-shadow: 0 8px 16px rgba(233, 30, 99, 0.3);
+            animation: slideIn 1.5s ease-out, sparkle 3s ease-in-out infinite;
+            border: 2px solid #ff80ab;
+        }
+        .slide.active {
+            display: block;
+        }
+        .video-section {
+            margin-top: 50px;
+            z-index: 2;
+            position: relative;
+        }
+        iframe {
+            width: 100%;
+            max-width: 640px;
+            height: 360px;
+            border: 3px solid #e91e63;
+            border-radius: 15px;
+            box-shadow: 0 0 20px rgba(233, 30, 99, 0.5);
+        }
+        /* Floating hearts animation */
+        .heart {
+            position: absolute;
+            font-size: 2em;
+            color: #e91e63;
+            animation: float 6s linear infinite;
+            z-index: 1;
+        }
+        .heart:nth-child(odd) { left: 10%; animation-delay: 0s; }
+        .heart:nth-child(even) { left: 80%; animation-delay: 2s; }
+        @keyframes glow {
+            from { text-shadow: 0 0 10px #ff80ab; }
+            to { text-shadow: 0 0 20px #ff4081, 0 0 30px #ff80ab; }
+        }
+        @keyframes slideIn {
+            from { transform: translateY(50px) scale(0.9); opacity: 0; }
+            to { transform: translateY(0) scale(1); opacity: 1; }
+        }
+        @keyframes sparkle {
+            0%, 100% { box-shadow: 0 8px 16px rgba(233, 30, 99, 0.3); }
+            50% { box-shadow: 0 8px 16px rgba(233, 30, 99, 0.6), 0 0 20px #ff80ab; }
+        }
+        @keyframes float {
+            0% { top: 100%; opacity: 0; transform: scale(0.5); }
+            10% { opacity: 1; }
+            90% { opacity: 1; }
+            100% { top: -10%; opacity: 0; transform: scale(1.2); }
+        }
+    </style>
+</head>
+<body>
+    <!-- Floating hearts -->
+    <div class="heart">❤️</div>
+    <div class="heart">💖</div>
+    <div class="heart">💕</div>
+    <div class="heart">💗</div>
+    <div class="heart">💓</div>
+
+    <h1>Phalak and Vihan's Dawn</h1>
+    <div class="story-container">
+        <div class="slide active" id="slide1">
+            In a quiet dawn where soft light wakes the sleeping earth<br>
+            there walks a girl named Phalak<br>
+            as though spring chose a single soul and whispered live
+        </div>
+        <div class="slide" id="slide2">
+            Her laughter rises like silver dew stirred by morning wind<br>
+            and every sound it makes lifts the weight from weary hearts<br>
+            for innocence breathes again when she smiles<br>
+            and suddenly the world remembers how to be gentle
+        </div>
+        <div class="slide" id="slide3">
+            She plays with days the way a child plays with rain<br>
+            not fearing its fall nor longing to hold it forever<br>
+            but delighting in each drop as if it were the first<br>
+            and time grows shy before her<br>
+            for she moves with a grace that refuses haste
+        </div>
+        <div class="slide" id="slide4">
+            Often she tends to life the way moonlight touches water<br>
+            soft unseen yet everything begins to glow<br>
+            her heart a small sanctuary where sorrow is allowed rest<br>
+            yet never made to stay<br>
+            she heals without naming the act<br>
+            she loves without asking permission from fate
+        </div>
+        <div class="slide" id="slide5">
+            O Phalak<br>
+            were the heavens searching for a secret they misplaced<br>
+            they might find it in your eyes<br>
+            for there lies the old truth that joy is not loud<br>
+            it is tender<br>
+            born in the quiet where souls take breath and remember they belong
+        </div>
+        <div class="slide" id="slide6">
+            And when you laugh<br>
+            I feel the universe grow bright<br>
+            as though every star returns to its beginning<br>
+            and vows once more to shine for love alone
+        </div>
+        <div class="slide" id="slide7">
+            Do not carry the world as if it owes you something heavy<br>
+            Walk light as you do now<br>
+            for even angels envy the freedom in your step<br>
+            The sky has never rushed to prove itself<br>
+            and neither should you
+        </div>
+        <div class="slide" id="slide8">
+            If someday the world forgets its wonder<br>
+            may your heart not follow<br>
+            You are not made for burden<br>
+            but for the gentle art of living<br>
+            for the soft miracle of simply being here<br>
+            and being enough
+        </div>
+        <div class="slide" id="slide9">
+            May each dawn greet you as a beloved<br>
+            and may you move through life unafraid<br>
+            for love trails behind you like fragrance from a garden no storm can wilt
+        </div>
+        <div class="slide" id="slide10">
+            Phalak<br>
+            stay as the first laugh of the universe<br>
+            stay as the child who trusts the wind<br>
+            stay as the soul who heals without trying<br>
+            and the world will always find reason<br>
+            to fall in love again<br>
+            because you exist, Your Vihan loves you
+        </div>
+    </div>
+    <div class="video-section">
+        <h2>Watch the Romantic Animated Story</h2>
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/v8oqbWrP1QY?autoplay=1&mute=1&loop=1&playlist=v8oqbWrP1QY" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+    </div>
+
+    <script>
+        let currentSlide = 0;
+        const slides = document.querySelectorAll('.slide');
+        const totalSlides = slides.length;
+
+        function showSlide(index) {
+            slides.forEach(slide => slide.classList.remove('active'));
+            slides[index].classList.add('active');
+        }
+
+        function nextSlide() {
+            currentSlide = (currentSlide + 1) % totalSlides;
+            showSlide(currentSlide);
+        }
+
+        // Auto-advance every 6 seconds for a romantic pace
+        setInterval(nextSlide, 6000);
+
+        // Add more hearts dynamically
+        setInterval(() => {
+            const heart = document.createElement('div');
+            heart.className = 'heart';
+            heart.textContent = '💖';
+            heart.style.left = Math.random() * 90 + '%';
+            heart.style.animationDelay = Math.random() * 5 + 's';
+            document.body.appendChild(heart);
+            setTimeout(() => heart.remove(), 6000);
+        }, 2000);
+    </script>
+</body>
+</html>
